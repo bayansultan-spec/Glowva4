@@ -1,0 +1,151 @@
+*{
+     margin: 0%;
+    padding: 0;
+    box-sizing: border-box;
+}
+ body{
+   width: 100%;
+   height: 100vh;
+    font-family: sans-serif;
+    background-image: 
+    linear-gradient(to bottom , rgba(0, 0, 0, 0.7),rgba(16, 15, 15, 0.784)),
+    url('../images/backgroundhome.jpg');
+    background-attachment:fixed ;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: rgb(223, 178, 151);
+    
+    }
+    header {
+       height: 100vh;
+    width: 100%;
+  background-color: rgb(54, 77, 54);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 10%
+    
+}
+header h1{
+   margin-right: 10%;
+    color:  rgba(198, 57, 11, 0.814);
+   
+}
+nav ul
+{
+ display: flex;
+ flex-direction: row;
+ align-items: center;
+ justify-content: center;
+ 
+}
+ nav ul li{
+    text-decoration: none;
+    display: flex;
+   justify-content: center;
+   flex-direction: row;
+   align-items: center;
+   margin-right: 50px
+  
+}
+ nav ul li a {
+display:flex;
+color: inherit;
+text-decoration: none;
+font-weight: 60;
+font-size:20px ;
+transition:0.5s ;
+
+}
+ nav ul li a:hover{
+    color: rgba(175, 50, 8, 0.814);
+    transform: scale(1.1);
+
+}
+
+    form{
+      border-radius: 20px;
+      border: 1px solid ;
+      padding: 20px;
+      margin: 70px auto;
+      text-align: center;
+      background-color:transparent;
+      color: wheat;
+      backdrop-filter:blur(15px);
+      width: 300px;
+      margin-bottom: 16%;
+
+    }
+    form.h1{
+      color: rgba(175, 50, 8, 0.814); ;
+    }
+    input{
+      padding: 10px;
+      margin: 10px 0;
+      width: 90%;
+      border-radius: 20px;
+      background-color: transparent;
+      color: rgba(198, 57, 11, 0.814);
+         border: 1px solid wheat;
+         outline: none;
+    }
+          button{
+         padding: 10px;
+         border-radius: 20px;
+         background-color:  rgba(198, 57, 11, 0.814);;
+         color:wheat;
+         border: none;
+         cursor: pointer;
+         margin-top: 20px;
+         font-size: 18px;
+         font-weight: 600;
+      }
+      
+      button:hover{
+         background-color: wheat;
+         color: rgba(198, 57, 11, 0.814);
+      }
+
+      input::placeholder{
+         color: wheat
+      }
+
+      a{
+         color: rgba(198, 57, 11, 0.814);
+         margin-left: 5px;
+         text-decoration: none;
+      }
+      
+      a:hover{
+         color: wheat;
+      }
+      
+      p{
+         font-size: 14px;
+         margin-top: 30px;
+      }
+          footer{
+      width: 100%;
+      background-color:rgb(54, 77, 54); 
+      font-size: large;
+    color:  rgba(198, 57, 11, 0.814);
+    background-size: 100%;
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    justify-content: center;
+}
+footer p{
+   height: 35px;
+   margin-bottom: 5px;
+   margin-top: 0%;
+   color: rgba(198, 57, 11, 0.814);
+      display: flex;
+      font-size: large;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+}
+
+
